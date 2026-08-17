@@ -1,0 +1,5 @@
+Product,Revenue,Region
+Widget A,100.0,North
+Widget B,200.0,South
+Widget C,,East
+,400.0,West

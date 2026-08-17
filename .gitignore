@@ -1,0 +1,18 @@
+# Virtual Environment
+venv/
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Testing
+.pytest_cache/
+
+# VS Code
+.vscode/
+
+.env
+.env.*
+venv/
+__pycache__/
