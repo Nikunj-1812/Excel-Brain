@@ -1,0 +1,10 @@
+Date,Region,Product,Units Sold,Revenue,Rating
+2026-01-01,North,Widget A,12.0,1200.0,4.5
+2026-01-02,South,Widget B,25.0,2500.0,4.325
+2026-01-03,East,Widget A,20.0,1500.0,4.2
+2026-01-04,West,Widget A,18.0,2000.0,3.8
+2026-01-05,East,Widget C,30.0,3000.0,4.9
+2026-01-06,North,Widget B,250.0,25000.0,5.0
+2026-01-07,South,Widget A,15.0,1500.0,4.0
+2026-01-08,East,Widget C,20.0,2000.0,4.1
+2026-01-09,West,Widget A,10.0,1000.0,4.325

@@ -24,10 +24,17 @@ from app.graph import run_pipeline_for_sheet, get_dataframe_from_ref, save_dataf
 from app.agents.qa_agent import run_qa_agent
 from app.agents.clean_report import run_clean_report
 
+from app.api.business_api import router as business_router
+from app.api.content_api import router as content_router
+from app.api.whatsapp_api import router as whatsapp_router
+from app.api.email_api import router as email_router
+from app.api.analytics_api import router as analytics_router
+from app.api.system_api import router as system_router
+
 app = FastAPI(
-    title="Sheet Brain API",
-    description="Domain-agnostic AI spreadsheet analyzer backend microservice",
-    version="1.0.0"
+    title="Business AI Operating System API",
+    description="Multi-tenant Business AI backend microservice with ExcelBrain, Business Brain, WhatsApp, Email, Social Media, and Governance",
+    version="2.0.0"
 )
 
 # CORS middleware for Next.js frontend integration
@@ -38,6 +45,15 @@ app.add_middleware(
     allow_methods=["*"],
     allow_headers=["*"],
 )
+
+# Mount Business OS routers
+app.include_router(business_router)
+app.include_router(content_router)
+app.include_router(whatsapp_router)
+app.include_router(email_router)
+app.include_router(analytics_router)
+app.include_router(system_router)
+
 
 class ChatRequest(BaseModel):
     question: str

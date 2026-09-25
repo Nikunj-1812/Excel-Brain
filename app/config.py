@@ -32,4 +32,24 @@ class Settings:
     QA_MAX_RESULT_ROWS: int = int(os.getenv("QA_MAX_RESULT_ROWS", "200"))
     QA_MAX_RESULT_COLS: int = int(os.getenv("QA_MAX_RESULT_COLS", "50"))
 
+    # WhatsApp & Meta API Integration
+    WHATSAPP_VERIFY_TOKEN: str = os.getenv("WHATSAPP_VERIFY_TOKEN", "mitra-whatsapp-verify-token")
+    META_APP_SECRET: str = os.getenv("META_APP_SECRET", "")
+    WHATSAPP_ACCESS_TOKEN: str = os.getenv("WHATSAPP_ACCESS_TOKEN", "")
+    WHATSAPP_PHONE_NUMBER_ID: str = os.getenv("WHATSAPP_PHONE_NUMBER_ID", "")
+
+    # Payment & Webhook Verification
+    RAZORPAY_KEY_ID: str = os.getenv("RAZORPAY_KEY_ID", "")
+    RAZORPAY_KEY_SECRET: str = os.getenv("RAZORPAY_KEY_SECRET", "")
+    RAZORPAY_WEBHOOK_SECRET: str = os.getenv("RAZORPAY_WEBHOOK_SECRET", "")
+
+    # Email Integration
+    SMTP_HOST: str = os.getenv("SMTP_HOST", "smtp.gmail.com")
+    SMTP_PORT: int = int(os.getenv("SMTP_PORT", "587"))
+    SMTP_USER: str = os.getenv("SMTP_USER", "")
+    SMTP_PASSWORD: str = os.getenv("SMTP_PASSWORD", "")
+
+    # Global Kill Switch State
+    GLOBAL_KILL_SWITCH_ENABLED: bool = os.getenv("GLOBAL_KILL_SWITCH_ENABLED", "false").lower() == "true"
+
 settings = Settings()

@@ -15,23 +15,23 @@ from app.database import log_model_call
 # Model Chains per task as specified in Section 6 of context.md / Master Prompt
 MODEL_CHAIN: Dict[str, List[Dict[str, str]]] = {
     "detect_type": [
-        {"provider": "groq", "model": "llama-3.3-70b-versatile"},
-        {"provider": "google", "model": "gemini-2.0-flash-lite"}
+        {"provider": "groq", "model": "llama-3.1-8b-instant"},
+        {"provider": "google", "model": "gemini-1.5-pro"}
     ],
     "clean": [
-        {"provider": "google", "model": "gemini-2.0-flash-lite"},
-        {"provider": "groq", "model": "llama-3.1-8b-instant"}
+        {"provider": "groq", "model": "llama-3.1-8b-instant"},
+        {"provider": "google", "model": "gemini-1.5-pro"}
     ],
     "analyze": [
-        {"provider": "google", "model": "gemini-2.0-flash"},
-        {"provider": "groq", "model": "llama-3.3-70b-versatile"}
+        {"provider": "groq", "model": "llama-3.1-8b-instant"},
+        {"provider": "google", "model": "gemini-1.5-pro"}
     ],
     "chart_select": [
-        {"provider": "groq", "model": "llama-3.3-70b-versatile"},
-        {"provider": "google", "model": "gemini-2.0-flash-lite"}
+        {"provider": "groq", "model": "llama-3.1-8b-instant"},
+        {"provider": "google", "model": "gemini-1.5-pro"}
     ],
     "insight_gen": [
-        {"provider": "google", "model": "gemini-2.0-flash"},
+        {"provider": "groq", "model": "llama-3.1-8b-instant"},
         {"provider": "mistral", "model": "mistral-small-latest"}
     ],
     "qa_agent": [
